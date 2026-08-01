@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial scale=1,0" />
+    <title>Trivia Game</title>
+    <link rel="stylesheet" href="CSS/estilos.css" />
+    <script src="JS/datosPrueba.js"></script>
+    <script src="JS/clases.js"></script>
+    <script src="JS/funciones.js"></script>
+  </head>
+  <body>
+    <!-- Trivia-->
+    <header>
+      <audio src="AUDIO/Correcto.mp3" id="audCorrecto"></audio>
+      <audio src="AUDIO/Incorrecto.mp3" id="audIncorrecto"></audio>
+
+      <img src="IMG/Trivia.png" width="130" height="100" alt="imagen de logo" />
+
+      <nav>
+        <ul>
+          <li>
+            <a href="#dg" id="nav1">Informaci&oacute;n General</a>
+          </li>
+          <li>
+            <a href="#gtygp" id="nav2">Administrar</a>
+          </li>
+          <li>
+            <a href="#aj" id="nav3">¡Jugar!</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Descripcion General-->
+    <section id="dgs">
+      <h1 id="dg">Descripci&oacute;n General</h1>
+      <h3>¿Qu&eacute; encontrar&aacute;s en este sitio?</h3>
+
+      <p>
+        En este sitio podr&aacute;s crear temas, preguntas y jugar a nuestra
+        versi&oacute;n del conocido juego de Trivia.
+      </p>
+      <p>
+        Es una prueba de conocimientos generales con preguntas y respuestas.
+      </p>
+      <p>
+        Cada tema tiene un nombre y una descripci&oacute;n. Cada pregunta es de
+        un tema, tiene un nivel (1-muy f&aacute;cil, ..., 5-muy dif&iacute;cil),
+        un texto que la describe y te aparecer&aacute;n varias respuestas, pero
+        una sola es la correcta. Si la respondes bien, sumas 10 puntos, por cada
+        error pierdes un punto, ¡pero puede usar la ayuda!.
+      </p>
+      <p>
+        El sitio fue desarrollado en el 1er. semestre 2024 - Programaci&oacute;n
+        I - Universidad ORT Uruguay por:
+      </p>
+
+      <p id="dgta">
+        <img
+          src="IMG/FelipeBoixfoto.JPG"
+          width="170"
+          height="150"
+          alt="imagen de felipe"
+          class="avatar"
+        />
+        Felipe Boix (329114)
+        <img
+          src="IMG/FacundoDominguezfoto.JPG"
+          width="170"
+          height="150"
+          alt="imagen de facundo"
+          class="avatar"
+        />
+        Facundo Dom&iacute;nguez (323069)
+      </p>
+    </section>
+
+    <!-- Gestion de Temas y Gestion de Preguntas-->
+    <section id="gtygps">
+      <!-- Gestion de Temas-->
+      <h1 id="gtygp">Gesti&oacute;n de temas</h1>
+      <h3>Alta de temas</h3>
+
+      <form id="form1">
+        <p>
+          <label for="nombre">Nombre</label>
+          <input type="text" name="Nombre" id="nombre" class="cd" required />
+
+          <label for="descrip">Descripci&oacute;n</label>
+          <input
+            type="text"
+            name="Descripcion"
+            id="descrip"
+            class="cd"
+            required
+          />
+
+          <button type="button" id="botonAgregar1">Agregar</button>
+        </p>
+      </form>
+
+      <h3>Datos generales de temas</h3>
+
+      <p id="parrafoDefensa"></p>
+
+      <p id="pTemas">Lista de temas (total de temas: 0)</p>
+      <ul id="lista1">
+        <li>Sin datos</li>
+      </ul>
+      <p id="pTemas2">
+        Promedio de preguntas por tema (cantidad total de preguntas/cantidad
+        total de temas): sin datos
+      </p>
+      <p>Temas sin preguntas:</p>
+      <ul id="listaTemasSinPregunta">
+        <li>Sin datos</li>
+      </ul>
+
+      <!--Gestion de Preguntas-->
+
+      <h1>Gesti&oacute;n de preguntas</h1>
+      <h3>Alta de preguntas</h3>
+
+      <form id="form2">
+        <p>
+          <label for="tema">Tema</label>
+          <select name="tema" size="1" id="tema" class="cd">
+            <option value="opcion0">&nbsp;</option>
+            <option value="opcion1">op1</option>
+            <option value="opcion2">op2</option>
+          </select>
+
+          <label for="nivel">Nivel</label>
+          <input
+            type="number"
+            name="Nivel"
+            id="nivel"
+            class="cdat2"
+            min="1"
+            max="5"
+            required
+          />
+        </p>
+
+        <p>
+          <label for="preg">Texto de la pregunta&nbsp;</label
+          ><input type="text" name="preg" id="preg" class="cdat1" required />
+          <label for="correcta">Respuesta Correcta&nbsp;</label
+          ><input
+            type="text"
+            name="correcta"
+            id="correcta"
+            class="cdat1"
+            required
+          />
+          <label for="incorrectas">Respuesta Incorrectas&nbsp;</label
+          ><input
+            type="text"
+            name="Incorrectas"
+            id="incorrectas"
+            class="cdat1"
+            required
+          /><button type="button" id="botonAgregar2">Agregar</button>
+        </p>
+      </form>
+
+      <h3>Datos generales de preguntas</h3>
+      <p id="totalPreguntasRegistradas">
+        Total de preguntas registradas: 0 preguntas
+      </p>
+      <p id="pPuntajeMaximo">
+        M&aacute;ximo puntaje obtenido por un jugador: sin datos
+      </p>
+
+      <p>
+        Preguntas registradas:
+        <input type="radio" name="Preg1" id="preg1" value="1" checked />
+        <label for="preg1">Orden nombre tema creciente/nivel creciente</label>
+        <input type="radio" name="Preg1" id="preg2" value="2" />
+        <label for="preg2">Orden nombre tema decreciente/nivel creciente</label>
+        <br />
+      </p>
+
+      <div id="divTabla">
+        <table id="tabla">
+          <thead>
+            <tr>
+              <th><b>Nombre del tema</b></th>
+              <th><b>Nivel</b></th>
+              <th><b>Texto de la pregunta</b></th>
+              <th><b>Respuesta correcta</b></th>
+              <th><b>Respuestas incorrectas</b></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!--¡A jugar!-->
+    <section id="ajs">
+      <h1 id="aj">¡A jugar!</h1>
+
+      <h3>Configuraci&oacute;n</h3>
+
+      <form id="form3">
+        <p>
+          <label for="stae">Tema a elegir</label>
+          <select name="temaAJ" size="1" id="stae" class="cd">
+            <option value="flecha">&nbsp;</option>
+          </select>
+
+          <label for="nvlj">Nivel del juego</label>
+          <input
+            type="number"
+            placeholder="1"
+            name="Nivel juego"
+            id="nvlj"
+            class="cdat2"
+            min="1"
+            max="5"
+            required
+          />
+          <input type="button" value="Jugar" id="botJugar" />
+        </p>
+      </form>
+
+      <div id="judini">
+        <h3>Juego</h3>
+        <p id="pPuntajeAcumulado">Puntaje acumulado en esta Partida: 0</p>
+        <p>La pregunta es...:</p>
+
+        <p id="tatip">TEXTO DE LA PREGUNTA</p>
+
+        <form>
+          <span id="sj1">
+            <button type="button" class="bottT1">Respuesta 1</button>
+            <button type="button" class="bottT1">Respuesta 2</button>
+            <button type="button" class="bottT1">Respuesta 3</button>
+          </span>
+        </form>
+
+        <br />
+        <br />
+
+        <form>
+          <span id="sj2">
+            <button type="button" class="bottT2" id="botAyuda">Ayuda</button
+            ><button type="button" class="bottT2" id="botSiguientePregunta">
+              Siguiente Pregunta</button
+            ><button type="button" class="bottT2" id="botTerminar">
+              Terminar
+            </button>
+          </span>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>

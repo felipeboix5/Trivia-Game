@@ -1,0 +1,54 @@
+# Trivia Game
+
+Interactive trivia web application built with HTML, CSS, and JavaScript.
+
+## Features
+
+- Create trivia topics
+- Upload default questions or create your own
+- View all questions, organized and color-coded by topic
+- Play quizzes by topic and difficulty level
+- Score tracking (+10 for correct answers, -1 for incorrect)
+- Sound effects
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript (vanilla)
+
+## Getting Started
+
+1. Clone the repository
+
+```bash
+   git clone https://github.com/your-username/trivia-game.git
+```
+
+2. Open `index.html` in your browser, or run it with Live Server (VS Code extension).
+
+## How to Use
+
+The main menu has three sections: **Información**, **Administrar**, and **Jugar**.
+Type at the first message "si" if you want the default set of questions, otherwise type "no".
+
+### Información
+
+General info about the application.
+
+### Administrar
+
+- **Alta de temas**: add a new topic, with a name and description.
+- **Datos generales de temas**: view all existing topics-description, average of questions per topic and topics without questions.
+- **Alta de preguntas**: add new questions under a chosen topic.
+- **Datos generales de preguntas**: view all existing questions, sortable and grouped by topic, each with its own color.
+
+### Jugar
+
+1. Select a topic and difficulty level.
+2. A question for that topic/level will be shown.
+   - Correct answer: +10 points.
+   - Incorrect answer: -1 point.
+3. If no questions are available for the selected topic/level, **"Siguiente pregunta"** will notify you.
+4. The same question stays on screen until you answer it or end the game.
+5. The score resets at the start of each new topic/level session and is shown at the end of the game.

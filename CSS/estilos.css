@@ -1,0 +1,209 @@
+/* CSS de caracter general*/
+
+#parrafoDefensa {
+  color: blue;
+}
+
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1vw;
+}
+
+body {
+  margin: 2.5%;
+  height: 10vh;
+}
+
+text {
+  padding-left: 10%;
+}
+
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 1.7vw;
+  font-weight: bolder;
+  padding: 1%;
+
+  -webkit-box-shadow: 0px 5px 5px 5px rgba(0, 0, 0, 0.1);
+  -moz-box-shadow: 0px 5px 5px 5px rgba(0, 0, 0, 0.1);
+  box-shadow: 0px 5px 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+  text-align: center;
+  font-size: 1.25vw;
+  font-weight: bold;
+}
+
+.cd {
+  margin-left: 7.5%;
+  max-width: 100px;
+  min-width: 100px;
+}
+
+.cdat1 {
+  max-width: 100px;
+  min-width: 100px;
+}
+
+.cdat2 {
+  width: 40px;
+  margin-left: 7.5%;
+}
+
+#addButton2 {
+  margin-left: 0.2%;
+}
+
+/* TRIVIA */
+header {
+  background-color: #f9a370;
+  text-align: center;
+}
+
+header img {
+  width: 20%;
+  height: auto;
+}
+
+header nav {
+  width: 100%;
+}
+
+header ul {
+  display: flex;
+  justify-content: center;
+
+  list-style: none;
+  padding-top: 1%;
+  margin: auto;
+  width: auto;
+}
+
+header li {
+  display: inline;
+  margin-left: 2%;
+  margin-right: 2%;
+}
+
+/* Descripcion General  */
+
+#dgs {
+  background-color: #f6f1db;
+}
+
+.avatar {
+  border-radius: 50%;
+  width: 10vw;
+  height: 10vw;
+  object-fit: cover;
+}
+
+#dgta {
+  display: flex;
+  align-items: center;
+}
+
+#dgta img {
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 5px;
+}
+
+/* Gestion de Temas y Gestion de preguntas */
+
+#gtygps {
+  background-color: #ffd388;
+}
+
+#gtygps table {
+  margin: auto;
+  border: 2px solid black;
+  width: 100%;
+  justify-content: center;
+  table-layout: fixed;
+  padding-bottom: 2%;
+}
+
+#gtygps tr {
+  width: 100%;
+}
+
+#gtygps td {
+  padding: 8px;
+  border: 1px solid black;
+  text-align: center;
+}
+
+#gtygps th /* No supimos arreglar los tamaños*/ {
+  border: 1px solid black;
+  width: auto;
+  text-align: center;
+  background-color: white;
+  position: sticky;
+  top: 0;
+}
+
+#divTabla {
+  overflow-y: auto;
+  min-height: 150px;
+  max-height: 500px;
+  position: relative;
+}
+
+/* A jugar */
+#ajs {
+  background-color: #fddac6;
+}
+
+#tatip {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background-color: #e17c24;
+
+  width: 85vw;
+  height: 3vw;
+  border: 0.5px solid;
+  margin: auto;
+}
+
+#sj1 {
+  display: flex;
+  justify-content: space-between;
+  width: 30vw;
+  height: 3vw;
+  margin: auto;
+  padding-top: 10px;
+  text-align: center;
+}
+
+.bottT1 {
+  color: white;
+  display: inline-block;
+  background-color: #e17c24;
+  border: 0.5px solid #ffffff;
+}
+
+#sj2 {
+  display: flex;
+  justify-content: space-between;
+  width: 20%;
+  margin: auto;
+  padding: 2px;
+  align-items: end;
+  white-space: nowrap;
+}
+
+.bottT2 {
+  display: inline-block;
+  margin-left: 1%;
+  margin-right: 1%;
+  margin-bottom: 4%;
+  padding-left: 2%;
+  padding-right: 2%;
+}
